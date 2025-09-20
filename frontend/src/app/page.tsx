@@ -1,40 +1,55 @@
 import Image from "next/image";
-import Header from "./components/Header";
+import Header from "./components/Header/Header";
 import { siteConfig } from "@/config/site.config";
+import ButtonPrimary from "./components/Button/ButtonPrimary";
+import ButtonSecondary from "./components/Button/ButtonSecondary";
+import ButtonGlass from "./components/Button/ButtonGlass";
+import Hero from "./components/Hero/Hero";
 
 
 export default function Home() {
   return (
     <>
-      <div className="relative w-full h-screen bg-cover bg-center bg-[url('/Main.png')] bg-no-repeat  px-[50px] ">
-      <Header/>
-    <div className="text-white mt-[246px] flex items-center gap-[8px]">
-    <Image src="/palkaEbanay.png" alt="палкаебучая" width={42} height={2} />
-    <p className="text-[18px] text-[#FF4C07]">{siteConfig.textorange}</p>
-    </div>
-    <h1 className="font-semibold text-[70px] text-white">
-<div className=" font-semibold leading-[92%] ">{siteConfig.largeText}</div>
-<div className="font-semibold leading-[92%] ">{siteConfig.largeText1}</div>
-   </h1>
+      <div className="relative w-full h-screen bg-cover bg-center bg-[url('/Main.png')] bg-no-repeat px-[3.125rem]"> 
+        <Header />
+        <div className="text-white mt-[15.375rem] flex items-center gap-[0.5rem]"> {/* 246px → 15.375rem, 8px → 0.5rem */}
+          <Image src="/palkaEbanay.png" alt="orangestick" width={42} height={2} />
+          <p className="text-[1.125rem] text-[#FF4C07]"> 
+            {siteConfig.subtitle}
+          </p>
+        </div>
 
-   <div className="mt-7">
+        <h1 className="font-semibold text-[4.375rem] text-white"> 
+          <div className="font-semibold leading-[92%]">{siteConfig.titleLine}</div>
+          <div className="font-semibold leading-[92%]">{siteConfig.titleLine1}</div>
+        </h1>
 
-   <div className="text-[20px] text-[#CDCDD0]">{siteConfig.maintitle}</div>
-   <div className="text-[20px] text-[#CDCDD0]">
-     {siteConfig.maintitle2}</div>
-   </div>
-
-          <div className="space-x-[21px]">
-        <button className="bg-[#FF4C07] mt-8 rounded-[5px] px-[27px] py-[17px] text-white text-[18px]">
-              Связаться со мной
-            </button>
-
-            <button className="border border-[#414149] mt-8 rounded-[5px] px-[56px] py-[17px] text-white text-[18px]">
-            Все услуги    </button>
+        <div className="mt-7"> {/* 7px → 0.4375rem */}
+          <div className="text-[1.25rem] text-[#CDCDD0]"> 
+            {siteConfig.description}
           </div>
+          <div className="text-[1.25rem] text-[#CDCDD0]">S
+            {siteConfig.description1}
+          </div>
+        </div>
+
+        <div className="space-x-[1.3125rem]"> 
+          <ButtonPrimary/>
+          <ButtonSecondary/>
+        </div>
+
+        <ButtonGlass />
+      </div>
+
+      <div className="bg-white/5">
+        <Hero />
+      </div>
+     
+
       
 
-      </div>
+      
+      
     
       </>
   );

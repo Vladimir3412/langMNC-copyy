@@ -6,7 +6,7 @@ export default function Header() {
     <>
      <header className=" w-full flex justify-between items-center py-10 text-white">
         <div className="flex items-center space-x-[6px] font-semibold text-[30px]">
-      <img src="/logo.png" alt="Logo" className="w-[50px] h-[50px]" />
+          <Image src="/logo.png" alt="Logo" width={50} height={50}  />
       <span>MasterOk</span>
     </div>
       {/* кнопочки хэдера */}

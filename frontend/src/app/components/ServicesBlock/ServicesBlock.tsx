@@ -4,10 +4,7 @@ import CardTwo from './CardTwo';
 import CardThree from './CardThree';
 import CardFour from './CardFour';
 
-
-
-
-export default function Hero() {
+export default function ServicesBlock() {
   return (
 
      <>
@@ -24,17 +21,11 @@ export default function Hero() {
         <div className='py-[2.5rem] '>
 
           <div className='flex gap-[1.25rem]'>
-            {/* 1-я карточка */}
-            <CardFirst/>
-            {/* 2-я карточка */}
+            <CardFirst/>   
             <CardTwo/>
-            {/* 3-я карточка */}
             <CardThree/>
-            {/* 4-я карточка */}
             <CardFour/>
           </div>
-
-
         </div>
 
         <section className='flex flex-col justify-center items-center text-center'>
@@ -44,20 +35,11 @@ export default function Hero() {
           </h2>
           <button className='px-[27px] py-[17px] rounded-[5px] text-white text-[1.125rem] bg-[#FF4C07]'>Связаться</button>
 
-
         </section>
 
       </div>
 
-      
-
-
-
      </>
-
-     
-
-            
-    
+             
   )
 }

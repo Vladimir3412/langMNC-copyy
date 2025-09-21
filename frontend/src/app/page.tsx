@@ -4,7 +4,8 @@ import { siteConfig } from "@/config/site.config";
 import ButtonPrimary from "./components/Button/ButtonPrimary";
 import ButtonSecondary from "./components/Button/ButtonSecondary";
 import ButtonGlass from "./components/Button/ButtonGlass";
-import Hero from "./components/Hero/Hero";
+import ServicesBlock from "./components/ServicesBlock/ServicesBlock";
+import About from "./components/AboutMe/About";
 
 
 export default function Home() {
@@ -46,7 +47,8 @@ export default function Home() {
       </div>
 
       <div className="bg-white/5">
-        <Hero />
+        <ServicesBlock />
+        <About/>
       </div>
      
     

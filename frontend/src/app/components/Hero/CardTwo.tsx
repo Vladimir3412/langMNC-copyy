@@ -8,7 +8,7 @@ export default function CardTwo() {
     <>
     <div className="relative w-[440px] h-[315px] p-[1.25rem] bg-[#F5F5F5] overflow-hidden">
                   <Image
-                    src="/Узор (Фон).png"
+          src="/uzor.png"
                     alt="Узор"
                     fill
                     className="object-contain object-left rounded-[0.625rem]"

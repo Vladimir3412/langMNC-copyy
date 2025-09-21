@@ -15,7 +15,8 @@ export default function ButtonGlass() {
         hover:bg-white/10 hover:shadow-lg hover:shadow-white/5
         active:scale-95 z-10 group 
         pl-[0.625rem] pr-[1.25rem] /* 10px → 0.625rem, 20px → 1.25rem */
-        mt-[10.625rem] /* 170px → 10.625rem */
+         /* 170px → 10.625rem */
+         
       ">
               <Image src="/human.png" alt="human" width={98} height={50} className="object-contain" />
               <div className="flex flex-col items-start justify-center text-left ml-[0.625rem] gap-[0.0625rem]"> {/* 10px → 0.625rem, 1px → 0.0625rem */}

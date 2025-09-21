@@ -8,7 +8,7 @@ export default function CardFour() {
     <>
     <div className="relative w-[440px] h-[315px] p-[1.25rem] bg-[#F5F5F5] overflow-hidden">
                   <Image
-                  src="/Узор 180(Фон).png"
+          src="/uzor-180.png"
                     alt="Узор"
                     fill
                     className="object-contain object-right rounded-[0.625rem]"

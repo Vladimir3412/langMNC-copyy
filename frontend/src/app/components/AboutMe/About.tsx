@@ -1,5 +1,6 @@
 import React from 'react'
 import Image from "next/image";
+import { siteConfig } from '@/config/site.config';
 
 export default function About() {
   return (
@@ -14,7 +15,7 @@ export default function About() {
                       width={315}
                       height={280}
                       className="relative z-10"
-                      priority
+                     
                   />
 
                   {/* Узор позади */}
@@ -57,15 +58,15 @@ export default function About() {
               <div className="flex flex-col py-[3.125rem] pr-[50px] max-w-[74.75rem]">
                   <div className="mb-[1.25rem]">
                       <p className="text-[2.5rem] font-medium leading-[110%]">
-                          Кто будет выполнять вашу работу
+                          {siteConfig.about.titleLine}
                       </p>
                       <p className="text-[2.5rem] font-medium leading-[110%]">
-                          и почему
-                          <span className="text-[#FF4C07]"> мне можно доверять</span>
+                          {siteConfig.about.titleLine1}
+                          <span className="text-[#FF4C07]">{siteConfig.about.titleLine2}</span>
                       </p>
                   </div>
                   <p className="text-[#706966] leading-[110%] text-[1.125rem]">
-                      Меня зовут Владимир, я мастер с опытом выполнения бытовых задач различной сложности. Работаю аккуратно, пунктуально и всегда довожу дело до конца. Для меня важно, чтобы клиент чувствовал себя спокойно: цена фиксируется заранее, я приезжаю вовремя и оставляю после себя порядок. Многие мои клиенты обращаются снова и советуют меня знакомым — это лучший показатель качества моей работы.
+                        {siteConfig.about.aboutMe}
                   </p>
               </div>
           </div>

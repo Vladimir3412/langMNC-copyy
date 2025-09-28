@@ -3,6 +3,8 @@ import ServicesBlock from "./components/ServicesBlock/ServicesBlock";
 import About from "./components/AboutMe/About";
 import Mainpage from "./components/mainpage";
 import Points from "./components/ServicePoints/points";
+import Reviews from "./components/ReviewsClients/Reviews";
+
 
 
 export default function Home() {
@@ -18,7 +20,9 @@ export default function Home() {
       <div className="bg-[#F5F5F5] h-[590px]">
         <Points/>
       </div>
-     
+      <div className="bg-[#FFFFFF]">
+      <Reviews />
+      </div>
       </>
   );
 }

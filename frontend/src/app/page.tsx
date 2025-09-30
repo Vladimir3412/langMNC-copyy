@@ -4,6 +4,7 @@ import About from "./components/AboutMe/About";
 import Mainpage from "./components/mainpage";
 import Points from "./components/ServicePoints/points";
 import Reviews from "./components/ReviewsClients/Reviews";
+import Comfortable from "./components/Comfortable/Comfortable";
 
 
 
@@ -17,12 +18,16 @@ export default function Home() {
         <About/>
       </div>
 
-      <div className="bg-[#F5F5F5] h-[590px]">
+      <div className="bg-[#F5F5F5] h-[590px] ">
         <Points/>
       </div>
       <div className="bg-[#FFFFFF]">
       <Reviews />
       </div>
+      <div className="bg-[#F5F5F5] h-[700px] ">
+        <Comfortable />
+      </div>
+    
       </>
   );
 }

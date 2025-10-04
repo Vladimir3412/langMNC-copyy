@@ -15,7 +15,7 @@ export default function Reviews() {
     const [swiper, setSwiper] = useState<SwiperType | null>(null);  
     return (
    <>
-          <div className='pl-[3.125rem] pt-[3.125rem] pb-[3.125rem]'>
+          <div className=' pt-[3.125rem] pb-[3.125rem]'>
               <section className='flex flex-col justify-center items-center text-center '>
                   <p className='items-center justify-center text-center text-[2.5rem] mb-5 font-medium'>
                     Что говорят 

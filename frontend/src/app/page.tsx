@@ -5,6 +5,10 @@ import Mainpage from "./components/mainpage";
 import Points from "./components/ServicePoints/points";
 import Reviews from "./components/ReviewsClients/Reviews";
 import Comfortable from "./components/Comfortable/Comfortable";
+import Faq from "./components/FAQ/Faq";
+import KoolFile from "./components/Last/KoolFile";
+
+
 
 
 
@@ -27,6 +31,16 @@ export default function Home() {
       <div className="bg-[#F5F5F5] h-[700px] ">
         <Comfortable />
       </div>
+      <div className="h-[644px]">
+
+      <Faq/>
+      </div>
+      <div className="bg-[#F5F5F5]">
+
+      <KoolFile/>
+      </div>
+
+
     
       </>
   );

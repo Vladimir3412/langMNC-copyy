@@ -18,10 +18,10 @@ function AccordionItem({
   ...props
 }: React.ComponentProps<typeof AccordionPrimitive.Item>) {
   return (
-          <AccordionPrimitive.Item
-            data-slot="accordion-item"
-            className={cn("", className)}
-            {...props}
+    <AccordionPrimitive.Item
+      data-slot="accordion-item"
+      className={cn("bg-[#F5F5F5] rounded-[0.625rem] overflow-hidden", className)}
+      {...props}
     />
   )
 }

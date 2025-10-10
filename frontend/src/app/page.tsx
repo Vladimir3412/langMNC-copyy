@@ -12,6 +12,7 @@ import KoolFile from "./components/Last/KoolFile";
 
 
 
+
 export default function Home() {
   return (
     <>
@@ -35,7 +36,7 @@ export default function Home() {
 
       <Faq/>
       </div>
-      <div className="bg-[#F5F5F5]">
+      <div className="bg-[#F5F5F5] mt-3">
 
       <KoolFile/>
       </div>

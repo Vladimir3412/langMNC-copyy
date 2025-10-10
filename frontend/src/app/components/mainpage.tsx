@@ -1,3 +1,4 @@
+'use client'
 import React from 'react'
 import ButtonGlass from './Button/ButtonGlass'
 import ButtonSecondary from './Button/ButtonSecondary'
@@ -5,11 +6,15 @@ import ButtonPrimary from './Button/ButtonPrimary'
 import { siteConfig } from '@/config/site.config'
 import Image from "next/image";
 import Header from './Header/Header'
+import { Element } from 'react-scroll';
 
 
 export default function Mainpage() {
   return (
     <>
+
+          <Element name="mainBlock">
+
           <div className="relative w-full h-screen bg-cover bg-no-repeat bg-top  bg-[url('/Main.png')]  px-[3.125rem] pb-[3.125rem] flex flex-col ">
               <Header />
 
@@ -44,6 +49,7 @@ export default function Mainpage() {
               </div>
 
           </div>
+    </Element>
     </>
   )
 }

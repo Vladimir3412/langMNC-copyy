@@ -1,5 +1,9 @@
+"use client";
+
 import React from 'react'
 import Image from "next/image";
+import { Link } from 'react-scroll';
+
 
 export default function Header() {
   return (
@@ -16,7 +20,16 @@ export default function Header() {
               <Image src="/geoLogo.png" alt="Гео" width={20} height={20} />
               <span>Казань</span>
             </button>
-            <button className="px-6 py-3 rounded-md bg-[#FF4C07] font-semibold">Оставить заявку</button>
+          
+
+            <Link
+              to="formBlock"   
+              smooth={true}    
+              duration={1000}   
+              offset={-50}
+            >
+              <button className="px-6 py-3 rounded-md bg-[#FF4C07] font-semibold cursor-pointer">Оставить заявку</button>
+            </Link>
           </nav>
         </div>
 

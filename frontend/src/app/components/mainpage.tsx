@@ -21,7 +21,7 @@ export default function Mainpage() {
               <div className="text-white mt-[15.375rem] flex items-center gap-[0.5rem] ">
                   <Image src="/palkaEbanay.png" alt="orangestick" width={42} height={2} />
                       <p className="  text-[1rem] md:text-[1.25rem]  xl:text-[1.5rem] text-[#FF4C07] leading-[92%] ">
-                      {siteConfig.main.subtitle}
+                      {siteConfig.main.subtitle} 
                   </p>
               </div>
 
@@ -50,9 +50,10 @@ export default function Mainpage() {
                   <ButtonSecondary />
               </div>
 
-                  <div className="mt-32 xl:mt-0 xl:absolute xl:bottom-[3.125rem] left-[3.125rem]">
-                  <ButtonGlass />
-              </div>
+              <div className="absolute bottom-[1rem] md:bottom-[3.125rem] left-[1rem] md:left-[3.125rem]">
+  <ButtonGlass />
+</div>
+
 
           </div>
     </Element>

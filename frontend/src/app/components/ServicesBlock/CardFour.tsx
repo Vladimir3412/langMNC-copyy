@@ -6,7 +6,7 @@ import { tags } from "@/config/site.config";
 export default function CardFour() {
   return (
     <>
-      <div className="relative w-[440px] h-[315px] p-[1.25rem] bg-[#F5F5F5] overflow-hidden rounded-[0.625rem]">
+      <div className="relative w-full max-w-[440px] h-[315px] p-[1.25rem] bg-[#F5F5F5] overflow-hidden rounded-[0.625rem]">
                   <Image
           src="/uzor-180.png"
                     alt="Узор"

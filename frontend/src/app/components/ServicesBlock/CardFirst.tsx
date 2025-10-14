@@ -4,7 +4,7 @@ import Image from "next/image";
 export default function CardFirst() {
   return (
     <>
-    <div className='relative w-[440px] h-[315px] p-[1.25rem]'>
+    <div className='relative w-full max-w-[440px] h-[315px]  p-[1.25rem]'>
                   <Image
                     src="/master.png"
                     alt="master.png"

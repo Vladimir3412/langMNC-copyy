@@ -7,7 +7,7 @@ import ButtonTagTransparent from '../Button/ButtonTagtransparent';
 export default function CardThree() {
   return (
     <>
-     <div className='relative w-[440px] h-[315px] p-[1.25rem]'>
+     <div className='relative w-full max-w-[440px] h-[315px] p-[1.25rem]'>
                   <Image
                     src="/Услуга2.png"
                     alt="Услуга2.png"
